@@ -9,3 +9,9 @@ config/passwords
 certs/*.key
 certs/*.csr
 certs/*.srl
+
+# Task 3 - ESP32
+esp32/build/
+esp32/sdkconfig
+esp32/sdkconfig.old
+esp32/main/secrets.h

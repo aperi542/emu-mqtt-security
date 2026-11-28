@@ -1,0 +1,12 @@
+#ifndef SECRETS_H
+#define SECRETS_H
+
+#define WIFI_SSID "YOUR_WIFI_NAME"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+#define MQTT_BROKER_URI "mqtts://YOUR_BROKER_HOST:8883"
+#define MQTT_USERNAME "EMU_01"
+#define MQTT_PASSWORD "YOUR_MQTT_PASSWORD"
+#define MQTT_TOPIC "emu/EMU_01/features"
+
+#endif
